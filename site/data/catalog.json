@@ -2306,15 +2306,8 @@
    ]
   },
   {
-   "id": "santan-pekat-2",
-   "name": "SANTAN PEKAT",
-   "kategori": "Lain-Lain Makanan Proses",
-   "unit": "Kilogram",
-   "grades": []
-  },
-  {
    "id": "santan-pekat",
-   "name": "SANTAN PEKAT F.A.Q",
+   "name": "SANTAN PEKAT",
    "kategori": "Lain-Lain Makanan Proses",
    "unit": "Kilogram",
    "grades": [
