@@ -46,15 +46,8 @@
    ]
   },
   {
-   "id": "ayam-hidup-2",
-   "name": "AYAM HIDUP",
-   "kategori": "Ternakan",
-   "unit": "Kilogram",
-   "grades": []
-  },
-  {
    "id": "ayam-hidup",
-   "name": "AYAM HIDUP F.A.Q",
+   "name": "AYAM HIDUP",
    "kategori": "Ternakan",
    "unit": "Kilogram",
    "grades": [
@@ -89,15 +82,8 @@
    ]
   },
   {
-   "id": "ayam-proses-standard-2",
-   "name": "AYAM PROSES STANDARD",
-   "kategori": "Ternakan",
-   "unit": "Kilogram",
-   "grades": []
-  },
-  {
    "id": "ayam-proses-standard",
-   "name": "AYAM PROSES STANDARD F.A.Q",
+   "name": "AYAM PROSES STANDARD",
    "kategori": "Ternakan",
    "unit": "Kilogram",
    "grades": [
@@ -150,15 +136,8 @@
    ]
   },
   {
-   "id": "bawang-besar-kuning-holland-2",
-   "name": "BAWANG BESAR KUNING / HOLLAND",
-   "kategori": "Sayur-Sayuran",
-   "unit": "Kilogram",
-   "grades": []
-  },
-  {
    "id": "bawang-besar-kuning-holland",
-   "name": "BAWANG BESAR KUNING / HOLLAND F.A.Q",
+   "name": "BAWANG BESAR KUNING / HOLLAND",
    "kategori": "Sayur-Sayuran",
    "unit": "Kilogram",
    "grades": [
@@ -184,15 +163,8 @@
    ]
   },
   {
-   "id": "bawang-besar-merah-india-2",
-   "name": "BAWANG BESAR MERAH (INDIA)",
-   "kategori": "Sayur-Sayuran",
-   "unit": "Kilogram",
-   "grades": []
-  },
-  {
    "id": "bawang-besar-merah-india",
-   "name": "BAWANG BESAR MERAH (INDIA) F.A.Q",
+   "name": "BAWANG BESAR MERAH (INDIA)",
    "kategori": "Sayur-Sayuran",
    "unit": "Kilogram",
    "grades": [
@@ -218,15 +190,8 @@
    ]
   },
   {
-   "id": "bawang-merah-kecil-india-2",
-   "name": "BAWANG MERAH / KECIL (INDIA)",
-   "kategori": "Sayur-Sayuran",
-   "unit": "Kilogram",
-   "grades": []
-  },
-  {
    "id": "bawang-merah-kecil-india",
-   "name": "BAWANG MERAH / KECIL (INDIA) F.A.Q",
+   "name": "BAWANG MERAH / KECIL (INDIA)",
    "kategori": "Sayur-Sayuran",
    "unit": "Kilogram",
    "grades": [
@@ -252,15 +217,8 @@
    ]
   },
   {
-   "id": "bawang-merah-rose-2",
-   "name": "BAWANG MERAH ROSE",
-   "kategori": "Sayur-Sayuran",
-   "unit": "Kilogram",
-   "grades": []
-  },
-  {
    "id": "bawang-merah-rose",
-   "name": "BAWANG MERAH ROSE F.A.Q",
+   "name": "BAWANG MERAH ROSE",
    "kategori": "Sayur-Sayuran",
    "unit": "Kilogram",
    "grades": [
@@ -268,15 +226,8 @@
    ]
   },
   {
-   "id": "bawang-putih-china-2",
-   "name": "BAWANG PUTIH (CHINA)",
-   "kategori": "Sayur-Sayuran",
-   "unit": "Kilogram",
-   "grades": []
-  },
-  {
    "id": "bawang-putih-china",
-   "name": "BAWANG PUTIH (CHINA) F.A.Q",
+   "name": "BAWANG PUTIH (CHINA)",
    "kategori": "Sayur-Sayuran",
    "unit": "Kilogram",
    "grades": [
@@ -311,15 +262,8 @@
    ]
   },
   {
-   "id": "betik-sekaki-2",
-   "name": "BETIK SEKAKI",
-   "kategori": "Buah-Buahan",
-   "unit": "Kilogram",
-   "grades": []
-  },
-  {
    "id": "betik-sekaki",
-   "name": "BETIK SEKAKI F.A.Q",
+   "name": "BETIK SEKAKI",
    "kategori": "Buah-Buahan",
    "unit": "Kilogram",
    "grades": [
@@ -597,15 +541,8 @@
    ]
   },
   {
-   "id": "daging-lembu-pejal-2",
-   "name": "DAGING LEMBU PEJAL",
-   "kategori": "Ternakan",
-   "unit": "Kilogram",
-   "grades": []
-  },
-  {
    "id": "daging-lembu-pejal",
-   "name": "DAGING LEMBU PEJAL F.A.Q",
+   "name": "DAGING LEMBU PEJAL",
    "kategori": "Ternakan",
    "unit": "Kilogram",
    "grades": [
@@ -1916,15 +1853,8 @@
    ]
   },
   {
-   "id": "nanas-josapine-ac5-2",
-   "name": "NANAS JOSAPINE (AC5)",
-   "kategori": "Buah-Buahan",
-   "unit": "Kilogram",
-   "grades": []
-  },
-  {
    "id": "nanas-josapine-ac5",
-   "name": "NANAS JOSAPINE (AC5) F.A.Q",
+   "name": "NANAS JOSAPINE (AC5)",
    "kategori": "Buah-Buahan",
    "unit": "Kilogram",
    "grades": [
@@ -2076,15 +2006,8 @@
    ]
   },
   {
-   "id": "pisang-berangan-2",
-   "name": "PISANG BERANGAN",
-   "kategori": "Buah-Buahan",
-   "unit": "Kilogram",
-   "grades": []
-  },
-  {
    "id": "pisang-berangan",
-   "name": "PISANG BERANGAN F.A.Q",
+   "name": "PISANG BERANGAN",
    "kategori": "Buah-Buahan",
    "unit": "Kilogram",
    "grades": [
@@ -2110,15 +2033,8 @@
    ]
   },
   {
-   "id": "pisang-mas-2",
-   "name": "PISANG MAS",
-   "kategori": "Buah-Buahan",
-   "unit": "Kilogram",
-   "grades": []
-  },
-  {
    "id": "pisang-mas",
-   "name": "PISANG MAS F.A.Q",
+   "name": "PISANG MAS",
    "kategori": "Buah-Buahan",
    "unit": "Kilogram",
    "grades": [
@@ -2511,15 +2427,8 @@
    ]
   },
   {
-   "id": "tembikai-merah-tanpa-biji-2",
-   "name": "TEMBIKAI MERAH TANPA BIJI",
-   "kategori": "Buah-Buahan",
-   "unit": "Kilogram",
-   "grades": []
-  },
-  {
    "id": "tembikai-merah-tanpa-biji",
-   "name": "TEMBIKAI MERAH TANPA BIJI F.A.Q",
+   "name": "TEMBIKAI MERAH TANPA BIJI",
    "kategori": "Buah-Buahan",
    "unit": "Kilogram",
    "grades": [
@@ -2707,15 +2616,8 @@
    ]
   },
   {
-   "id": "ubi-kentang-holland-2",
-   "name": "UBI KENTANG HOLLAND",
-   "kategori": "Sayur-Sayuran",
-   "unit": "Kilogram",
-   "grades": []
-  },
-  {
    "id": "ubi-kentang-holland",
-   "name": "UBI KENTANG HOLLAND F.A.Q",
+   "name": "UBI KENTANG HOLLAND",
    "kategori": "Sayur-Sayuran",
    "unit": "Kilogram",
    "grades": [
@@ -2761,6 +2663,6 @@
  ],
  "dates": {
   "min": "2026-06-27",
-  "max": "2026-12-13"
+  "max": "2026-12-14"
  }
 }
